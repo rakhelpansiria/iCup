@@ -1,0 +1,271 @@
+/* font dari Google */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Quicksand:wght@500;700&display=swap');
+
+body{
+    font-family: 'Quicksand', Arial, sans-serif;
+    background: #f8f9ff;
+    color: #2a3a63;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3{
+    font-family: 'Fredoka', Arial, sans-serif;
+}
+
+/* --- header --- */
+header{
+    background: #e3efff;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    font-size: 40px;
+    color: #2a3b8f;
+    margin: 0;
+}
+
+header h1 span{
+    color: #f0467f;
+}
+
+header h1::after{
+    content: " 🐟";
+}
+
+header p{
+    margin: 5px;
+}
+
+/* --- navbar --- */
+nav{
+    background: #fce8f0;
+    padding: 12px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a{
+    color: #2a3b8f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #c53d6b;
+}
+
+/* --- section --- */
+section{
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+section h2{
+    text-align: center;
+    color: #2a3b8f;
+}
+
+.sub{
+    text-align: center;
+}
+
+/* --- beranda dan detail --- */
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #e3efff;
+    border-radius: 10px;
+}
+
+.hero div{
+    flex: 1;
+}
+
+.hero h2{
+    text-align: left;
+}
+
+.hero img{
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* --- tombol --- */
+.tombol{
+    display: inline-block;
+    background: #c53d6b;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.tombol:hover{
+    background: #a82f58;
+}
+
+/* --- kartu ikan --- */
+.daftar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.kartu{
+    width: 260px;
+    background: white;
+    border: 1px solid #dce4f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.kartu img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.isi{
+    padding: 15px;
+}
+
+.isi h3{
+    margin: 0 0 8px;
+    color: #2a3b8f;
+}
+
+/* --- pencarian --- */
+.cari{
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid #b9cce8;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.pesan{
+    display: none;
+    text-align: center;
+}
+
+/* --- perawatan --- */
+.tips{
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #dce4f0;
+    border-radius: 8px;
+}
+
+.tips h3{
+    margin-top: 0;
+}
+
+.dua{
+    display: flex;
+    gap: 15px;
+}
+
+.boleh, .jangan{
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.boleh{
+    background: #e2f3ec;
+}
+
+.jangan{
+    background: #fce8f0;
+}
+
+/* --- tentang --- */
+.tentang{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.kotak{
+    flex: 1;
+    min-width: 220px;
+    background: white;
+    padding: 15px;
+    border: 1px solid #dce4f0;
+    border-radius: 8px;
+}
+
+.lebar{
+    flex-basis: 100%;
+}
+
+.k2{
+    background: #e3efff;
+}
+
+.k3{
+    background: #fce8f0;
+}
+
+/* --- footer --- */
+footer{
+    background: #eee8fa;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+footer p{
+    margin: 5px;
+}
+
+footer a{
+    color: #2a3b8f;
+}
+
+/* --- tampilan HP --- */
+@media (max-width: 600px){
+    .hero, .dua{
+        flex-direction: column;
+    }
+
+    .hero{
+        margin: 15px;
+    }
+
+    .hero h2{
+        text-align: center;
+    }
+
+    nav ul{
+        gap: 15px;
+    }
+
+    .kartu{
+        width: 100%;
+    }
+
+    .kotak{
+        min-width: 0;
+        flex-basis: 100%;
+    }
+}

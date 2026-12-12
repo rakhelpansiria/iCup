@@ -1,0 +1,192 @@
+/* font dari Google */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Quicksand:wght@500;700&display=swap');
+
+body{
+    font-family: 'Quicksand', Arial, sans-serif;
+    background: #f8f9ff;
+    color: #2a3a63;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- login --- */
+.login{
+    max-width: 320px;
+    margin: 60px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #dce4f0;
+    border-radius: 8px;
+}
+
+.login h1{
+    font-family: 'Fredoka', Arial, sans-serif;
+    color: #f0467f;
+    text-align: center;
+}
+
+.login h2,
+.login p{
+    text-align: center;
+}
+
+/* --- sidebar --- */
+.sidebar{
+    width: 180px;
+    min-height: 100vh;
+    background: #e3efff;
+    padding: 20px;
+    box-sizing: border-box;
+    position: fixed;
+}
+
+.sidebar h2{
+    text-align: center;
+    font-family: 'Fredoka', Arial, sans-serif;
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li{
+    margin: 20px 0;
+}
+
+.sidebar a{
+    color: #2a3b8f;
+    text-decoration: none;
+}
+
+.sidebar a:hover{
+    text-decoration: underline;
+}
+
+.sidebar .logout{
+    color: #c53d6b;
+}
+
+/* --- konten utama --- */
+.main-content{
+    margin-left: 180px;
+    padding: 40px;
+}
+
+header{
+    margin-bottom: 20px;
+}
+
+header h1{
+    font-size: 25px;
+}
+
+/* --- dashboard --- */
+.card{
+    background: #fce8f0;
+    width: 200px;
+    max-width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.card p{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* --- tabel --- */
+.tabel{
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td{
+    padding: 10px;
+    border: 1px solid #dce4f0;
+    text-align: left;
+}
+
+th{
+    background: #e3efff;
+}
+
+td img{
+    width: 70px;
+    height: 60px;
+    object-fit: cover;
+}
+
+td form{
+    display: inline-block;
+}
+
+/* --- form tambah dan edit --- */
+.form-data{
+    background: white;
+    padding: 20px;
+    max-width: 600px;
+    border: 1px solid #dce4f0;
+    border-radius: 8px;
+}
+
+input, textarea, select{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #b9cce8;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+/* --- tombol --- */
+button{
+    background: #c53d6b;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+button:hover{
+    background: #a82f58;
+}
+
+a{
+    color: #2a3b8f;
+}
+
+.main-content header a{
+    display: inline-block;
+    background: #e3efff;
+    padding: 7px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* --- tampilan HP --- */
+@media (max-width: 768px){
+    .sidebar{
+        position: static;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content{
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .login{
+        margin: 30px 15px;
+    }
+}
