@@ -37,7 +37,9 @@ if (isset($_POST['update'])) {
     $gambar = $data['gambar'];
 
     // validasi input
-    if (!hash_equals($_SESSION['token'], $_POST['token'] ?? '')) {
+    if (!isset($_POST['token']) ||
+        !is_string($_POST['token']) ||
+        !hash_equals($_SESSION['token'], $_POST['token'])) {
         $pesan = "Permintaan tidak valid.";
     }
     elseif ($nama_ikan == "" || $ciri_ciri == "" || $deskripsi == "" ||

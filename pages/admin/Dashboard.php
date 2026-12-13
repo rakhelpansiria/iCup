@@ -41,7 +41,7 @@ $data = mysqli_fetch_assoc($result);
             <p>Anda sedang berada di halaman dashboard iCup.</p>
         </header>
 
-        <section class="cards">
+        <section>
             <div class="card">
                 <h3>Total Jenis Cupang</h3>
                 <p><?php echo $data['total']; ?></p>

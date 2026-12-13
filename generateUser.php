@@ -31,6 +31,7 @@ $password = rtrim(fgets(STDIN), "\r\n");
 if (!preg_match('/^[a-zA-Z0-9_]{3,50}$/', $username) ||
     !filter_var($email, FILTER_VALIDATE_EMAIL) ||
     strlen($email) > 100 ||
+    $nama_lengkap == "" ||
     strlen($nama_lengkap) > 100 ||
     strlen($password) < 8 ||
     strlen($password) > 72){
